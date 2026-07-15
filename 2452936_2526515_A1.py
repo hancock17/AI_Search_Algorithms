@@ -1,7 +1,3 @@
-"""
-Turab Erkin Akdeniz - Kaan Kırgıl
-"""
-
 # survival map
 graph = {
     'S': {'C1': 99, 'F': 80},
